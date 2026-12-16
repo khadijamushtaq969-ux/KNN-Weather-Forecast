@@ -107,7 +107,7 @@ streamlit run app.py
 
 The application is deployed using **Streamlit Community Cloud**.
 
-**[Open Live Application](YOUR_STREAMLIT_APP_LINK)**
+**[Open Live Application] https://knn-weather-forecast-gj8gtmrkheqcjnggwi6vmj.streamlit.app/
 
 ## 👩‍💻 Author
 
